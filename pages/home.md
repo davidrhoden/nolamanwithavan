@@ -73,11 +73,12 @@ If it really can't be disassembled, I'll need to see pictures and/or measurement
 That raises the price somewhat.
 
 - Books are heavy, and they should be in small boxes.
-Most storage places, and some big box stores, sell book boxes! They're small, so they're cheap. You'll thank yourself later.
+Many storage places, and some big box stores, sell book boxes! They're small, so they're cheap. You'll thank yourself later.
 I can bring book boxes for $3/box.
 
 -----
 
-Venmo, PayPal, or cash are the accepted forms of payment.
+Venmo, PayPal, or cash are the accepted forms of payment. Sorry, no Zelle.
+
 Payment is required once the items are loaded on the truck.
 

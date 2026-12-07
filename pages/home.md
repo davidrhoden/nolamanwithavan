@@ -82,3 +82,7 @@ Venmo, PayPal, or cash are the accepted forms of payment. Sorry, no Zelle.
 
 Payment is required once the items are loaded on the truck.
 
+-----
+
+{% include "components/form.njk" %}
+

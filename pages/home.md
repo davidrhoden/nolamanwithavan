@@ -74,7 +74,7 @@ That raises the price somewhat.
 
 - Books are heavy, and they should be in small boxes.
 Many storage places, and some big box stores, sell book boxes! They're small, so they're cheap. You'll thank yourself later.
-I can bring book boxes for $3/box.
+I can bring book boxes for $5/box.
 
 -----
 

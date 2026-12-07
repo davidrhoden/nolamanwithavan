@@ -324,8 +324,12 @@ picture {
 form label { display: block; margin-top: 1em; font-weight: 600; }
 form fieldset { margin-top: 1em; border: 1px solid var(--color-gray-50); }
 form fieldset label { font-weight: normal; margin-top: .4em; }
-form input[type="text"], form input[type="tel"], form input[type="email"], form input[type="date"], form textarea {
+form input[type="text"], form input[type="tel"], form input[type="email"], form input[type="date"], form input[type="number"], form textarea {
 	display: block; width: 100%; padding: .5em; font: inherit; color: inherit;
 	background: var(--background-color); border: 1px solid var(--color-gray-50); border-radius: 4px;
 }
 form .button { margin-top: 1.5em; padding: .6em 1.2em; font: inherit; font-weight: 600; cursor: pointer; }
+form hr { margin: 2em 0 0; border: 0; border-top: 1px solid rgba(0, 0, 0, 0.15); }
+@media (prefers-color-scheme: dark) {
+	form hr { border-top-color: rgba(255, 255, 255, 0.2); }
+}

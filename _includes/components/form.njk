@@ -31,8 +31,9 @@
     <label><input type="checkbox" name="supplies" value="hand tools"> Screwdrivers, wrenches, other hand tools</label>
     <label><input type="checkbox" name="supplies" value="furniture dolly"> Furniture dolly</label>
     <label><input type="checkbox" name="supplies" value="hand truck"> Hand truck</label>
-    <label><input type="checkbox" name="supplies" value="book boxes"> Book boxes ($5 each)</label>
   </fieldset>
+  <label for="book_boxes">How many book boxes should I bring? ($5 each)</label>
+  <input type="number" name="book_boxes" id="book_boxes" min="0" step="1" value="0" inputmode="numeric">
   <label for="photos">Photos of the items (optional, helps with the quote)</label>
   <input type="file" name="photos" id="photos" accept="image/*" multiple>
   <br>

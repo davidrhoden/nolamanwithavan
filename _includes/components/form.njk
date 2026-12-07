@@ -1,17 +1,39 @@
-<form name="contact" method="POST" netlify>
+<form id="form" name="quote" method="POST" action="/thanks/" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
+  <input type="hidden" name="form-name" value="quote">
+  <p class="visually-hidden"><label>Don't fill this out if you're human: <input name="bot-field"></label></p>
+  <h2>Get a quote</h2>
   <label for="name">Name</label>
-  <input type="text" name="name" id="name" autocomplete="name" placeholder="Your name" title="Please enter your name" required>
-  <label for="email">Email</label>
-  <input type="email" name="email" id="email" autocomplete="email" placeholder="Your email address" title="The domain portion of the email address is invalid (the portion after the @)." pattern="^([^\x00-\x20\x22\x28\x29\x2c\x2e\x3a-\x3c\x3e\x40\x5b-\x5d\x7f-\xff]+|\x22([^\x0d\x22\x5c\x80-\xff]|\x5c[\x00-\x7f])*\x22)(\x2e([^\x00-\x20\x22\x28\x29\x2c\x2e\x3a-\x3c\x3e\x40\x5b-\x5d\x7f-\xff]+|\x22([^\x0d\x22\x5c\x80-\xff]|\x5c[\x00-\x7f])*\x22))*\x40([^\x00-\x20\x22\x28\x29\x2c\x2e\x3a-\x3c\x3e\x40\x5b-\x5d\x7f-\xff]+|\x5b([^\x0d\x5b-\x5d\x80-\xff]|\x5c[\x00-\x7f])*\x5d)(\x2e([^\x00-\x20\x22\x28\x29\x2c\x2e\x3a-\x3c\x3e\x40\x5b-\x5d\x7f-\xff]+|\x5b([^\x0d\x5b-\x5d\x80-\xff]|\x5c[\x00-\x7f])*\x5d))*(\.\w{2,})+$" required>
-  <label for="message">Please tell me what job I can help you with (basically, what are we moving?):</label>
-  <textarea name="message" id="message" placeholder="Write your message here" rows="7" required></textarea>
-  <label for="issues_checklist">Are any of these things part of the job?</label>
-  - stairs?
-  - parking?
-  <label for="supplies_checklist">Which supplies and tools should I bring:</label>
-  - moving blankets/dropcloths/tarps
-  - screwdrivers, wrenches, other hand tools
-  - furniture dolly
-  - hand truck
-  <button class="submit button" type="submit" name="submit">Send Message</button>
+  <input type="text" name="name" id="name" autocomplete="name" required>
+  <label for="phone">Phone (for calls or texts)</label>
+  <input type="tel" name="phone" id="phone" autocomplete="tel" required>
+  <label for="email">Email (optional)</label>
+  <input type="email" name="email" id="email" autocomplete="email">
+  <label for="items">What are we moving or hauling?</label>
+  <textarea name="items" id="items" rows="6" placeholder="e.g. a couch, a king mattress, and six boxes" required></textarea>
+  <label for="pickup">Pickup address or neighborhood</label>
+  <input type="text" name="pickup" id="pickup" autocomplete="street-address" required>
+  <label for="dropoff">Drop-off address or neighborhood</label>
+  <input type="text" name="dropoff" id="dropoff" required>
+  <label for="date">When do you need it?</label>
+  <input type="date" name="date" id="date">
+  <label for="date_notes">Time of day or flexibility</label>
+  <input type="text" name="date_notes" id="date_notes" placeholder="e.g. mornings only, or any day next week">
+  <fieldset>
+    <legend>Anything that will affect the job?</legend>
+    <label><input type="checkbox" name="issues" value="stairs"> Stairs</label>
+    <label><input type="checkbox" name="issues" value="hard parking"> Hard parking or long carry</label>
+    <label><input type="checkbox" name="issues" value="heavy items"> Heavy items (dresser, appliance, etc.)</label>
+    <label><input type="checkbox" name="issues" value="need helper"> I can't help lift, so I'll need a second person</label>
+  </fieldset>
+  <fieldset>
+    <legend>Tools I should bring</legend>
+    <label><input type="checkbox" name="supplies" value="blankets"> Moving blankets, drop cloths, tarps</label>
+    <label><input type="checkbox" name="supplies" value="hand tools"> Screwdrivers, wrenches, other hand tools</label>
+    <label><input type="checkbox" name="supplies" value="furniture dolly"> Furniture dolly</label>
+    <label><input type="checkbox" name="supplies" value="hand truck"> Hand truck</label>
+    <label><input type="checkbox" name="supplies" value="book boxes"> Book boxes ($3 each)</label>
+  </fieldset>
+  <label for="photos">Photos of the items (optional, helps with the quote)</label>
+  <input type="file" name="photos" id="photos" accept="image/*" multiple>
+  <button class="submit button" type="submit">Request a quote</button>
 </form>
